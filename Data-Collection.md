@@ -22,4 +22,26 @@
   <img src="https://github.com/ahedodeh/EcoTrack/assets/101245228/8672c874-0f32-4b4c-9f4e-606dd3002cf0" alt="data_source6" width="500">
 </p>
 
-*Upload Data Files: For users choosing a file as their data source, EcoTrack seamlessly integrates with Firebase Storage to facilitate the upload process. 
+* Upload Data Files: For users choosing a file as their data source, EcoTrack seamlessly integrates with Firebase Storage to facilitate the upload process. 
+
+<p align="center">
+  <b>Uploading file:</b><br>
+  <img src="https://github.com/ahedodeh/EcoTrack/assets/101245228/4225cac0-1dcf-42f9-908a-787e84930cbd" alt="upload1" width="500">
+</p>
+
+<p align="center">
+  <b>Show all data files uploaded:</b><br>
+  <img src="https://github.com/ahedodeh/EcoTrack/assets/101245228/2c717d7c-4e47-465e-bc42-b15ecd158c59" alt="upload3" width="500">
+</p>
+
+<p align="center">
+  <b>Files on firebase:</b><br>
+  <img src="https://github.com/ahedodeh/EcoTrack/assets/101245228/3a19535e-0e42-4c7b-81a0-ee699b6fd17b" alt="upload2" width="500">
+</p>
+
+<p align="center">
+  <b>Delete file:</b><br>
+  <img src="https://github.com/ahedodeh/EcoTrack/assets/101245228/61e84f14-90ab-4ddb-a1f8-6c0862269689" alt="upload4" width="500">
+</p>
+
+* Environmental Data: now the data we collected have two sources (data file , or data source table) 
