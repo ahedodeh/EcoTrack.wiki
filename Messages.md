@@ -19,6 +19,6 @@
 
 
 <p align="center">
-  <b>Valid log in:</b><br>
+  <b>Get messages:</b><br>
   <img src="https://github.com/ahedodeh/EcoTrack/assets/101245228/bed990d0-7db7-4ba3-8434-1fc75ec5e672" alt="mssg 3" width="500">
 </p>
