@@ -10,6 +10,7 @@
 <p align="center">
   <b>Search the data source by name:</b><br>
   <img src="https://github.com/ahedodeh/EcoTrack/assets/101245228/bb1895ba-b911-44fe-9d92-4960fe158cec" alt="data_source3" width="500">
+
 </p>
 
 <p align="center">
@@ -45,3 +46,23 @@
 </p>
 
 * Environmental Data: now the data we collected have two sources (data file , or data source table) 
+
+<p align="center">
+  <b>Post environmental data:</b><br>
+  <img src="https://github.com/ahedodeh/EcoTrack/assets/101245228/46944654-809c-4ea2-9071-7befa9a6d7b8" alt="enviromental_post" width="500">
+</p>
+
+<p align="center">
+  <b>GET environmental data:</b><br>
+  <img src="https://github.com/ahedodeh/EcoTrack/assets/101245228/a76f42e4-1b43-4231-8147-713f6e87f6ea" alt="enviromental_get" width="500">
+</p>
+
+<p align="center">
+  <b>Update environmental data:</b><br>
+  <img src="https://github.com/ahedodeh/EcoTrack/assets/101245228/13af6d4f-9d73-4dd3-a724-1f9a99d4eccb" alt="enviromental_put" width="500">
+</p>
+
+<p align="center">
+  <b>Delete environmental data:</b><br>
+  <img src="https://github.com/ahedodeh/EcoTrack/assets/101245228/d390fc53-6f33-46fa-b5f2-5b4fa27858f9" alt="enviromental_delete" width="500">
+</p>
