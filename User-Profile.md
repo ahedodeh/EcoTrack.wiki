@@ -4,7 +4,7 @@
  1. Create account: users are required to provide essential information, including a unique username, email address, and password, all of which are mandatory for account creation. Additionally, users have the option to include their interests and location, although these fields are marked as optional. 
 
 Create a new user:
-![Create 1](https://raw.githubusercontent.com/ahedodeh/EcoTrack/main/f03c2595-7ab2-4fac-a452-c624430e5b5b.png)
+![Create 1](https://raw.githubusercontent.com/ahedodeh/EcoTrack/main/path/to/your/image.png)
 
 ÷f the user exist before:
 ![Create 2](https://raw.githubusercontent.com/ahedodeh/EcoTrack/main/f03c2595-7ab2-4fac-a452-c624430e5b5b.png)
