@@ -1,3 +1,4 @@
+
 ### The User Profiles feature in EcoTrack empowers users to create and oversee their profiles, allowing them to monitor their environmental contributions and interests. 
 
 ### So we made 6 Apies to achieve this:
@@ -12,3 +13,4 @@ If the user exist before:
 If all required fields are not present:
 ![Create 3](https://raw.githubusercontent.com/ahedodeh/EcoTrack/main/f03c2595-7ab2-4fac-a452-c624430e5b5b.png)
 
+![](![Create 1](https://github.com/ahedodeh/EcoTrack/issues/26#issue-2058683545))
