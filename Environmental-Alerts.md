@@ -6,3 +6,7 @@ Firebase Admin is a user-friendly platform that allows for simplified management
 > *  temperatureThreshold: 30
 > * humidityThreshold: 60
 
+<p align="center">
+  <b>Notification (post/):</b><br>
+  <img src="https://github.com/ahedodeh/EcoTrack/assets/101245228/bc7f2c60-a05b-42eb-adb0-051bb2c8ac0b" alt="notification" width="500">
+</p>
