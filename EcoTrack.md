@@ -1,5 +1,3 @@
-# **EcoTrack**
-
 ## Introduction
 EcoTrack is a platform, for monitoring and reporting on the environment. It has an API that is specifically designed to collect, share and analyze data. This project was developed as part of an Advanced Software Engineering course with a focus on functionalities like gathering data from sources creating user profiles issuing environmental alerts enabling community reporting calculating sustainability scores providing educational resources and facilitating open access, to data.
 
