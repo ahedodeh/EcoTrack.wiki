@@ -2,10 +2,10 @@
 
 <p align="center">
   <b>Top three users</b><br>
-  <img src="https://github.com/ahedodeh/EcoTrack/assets/101245228/9ec90425-777f-481c-988f-0818b305dda2" alt="report_post" width="500">
+  <img src="https://github.com/ahedodeh/EcoTrack/assets/101245228/2fe1ceaa-2f64-4322-90eb-9ce998337fbd" alt="top3" width="500">
 </p>
 
 <p align="center">
-  <b>Create a report:</b><br>
-  <img src="https://github.com/ahedodeh/EcoTrack/assets/101245228/9ec90425-777f-481c-988f-0818b305dda2" alt="report_post" width="500">
+  <b>User Score:</b><br>
+  <img src="https://github.com/ahedodeh/EcoTrack/assets/101245228/d659708b-212e-429b-9572-53bd4de0d692" alt="repouserScorert_post" width="500">
 </p>
