@@ -1,0 +1,1 @@
+### Community Reporting feature enables users to actively participate in environmental stewardship by reporting various issues.
