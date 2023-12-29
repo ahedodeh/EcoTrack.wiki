@@ -1,0 +1,1 @@
+### Sustainability Score is a comprehensive scoring system designed to evaluate users' environmental contributions and sustainability efforts. This score is determined by analyzing the data users provide and the actions they take within the platform. 
